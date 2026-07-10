@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çempion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Arxa planda nəhəng, solğun "GOLD" mətni -->
+    <div class="bg-overlay-text">GOLD</div>
+
+    <main class="wrapper">
+        <!-- Sol tərəf: Faktlar və Sərt Tipoqrafiya -->
+        <section class="content-side">
+            <div class="meta-tag">// Gold medal for Golden girl</div>
+            
+            <h1 class="main-title">
+               Ruzanna<br>
+                <span class="gold-text">Mammadova</span>
+            </h1>
+            
+            <p class="description">
+                Buda məndən sizə təbrik. Ən yaxşılarına layiqsiz sadəcə əlimizdən gələn bu qədərdir.
+            </p>
+
+            <!-- Konkret Texniki Göstəricilər -->
+            <div class="specs-grid">
+                <div class="spec-item">
+                    <span class="label">STATUS</span>
+                    <span class="value">MƏĞLUBEDİLMƏZ</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sağ tərəf: İdmançının Portreti -->
+        <section class="image-side">
+            <div class="frame">
+                <picture>
+                    <source media="(max-width: 600px)" srcset="sekil-mobile.webp" type="image/webp">
+                    <source srcset="sekil.webp" type="image/webp">
+                    <source media="(max-width: 600px)" srcset="sekil-mobile.jpg" type="image/jpeg">
+                    <img src="sekil.jpg" alt="Champion" class="hero-image" width="1116" height="792" fetchpriority="high">
+                </picture>
+                <div class="gradient-cutoff"></div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
